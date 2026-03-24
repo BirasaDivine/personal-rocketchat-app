@@ -1,0 +1,18 @@
+{
+    "id": "d989c97f-8dc7-4449-8be5-eb83962fa1a9",
+    "version": "0.0.1",
+    "requiredApiVersion": "^1.44.0",
+    "iconFile": "icon.png",
+    "author": {
+        "name": "BirasaDivine",
+        "homepage": "https://github.com/BirasaDivine",
+        "support": "https://github.com/BirasaDivine"
+    },
+    "name": "BirasaDivineApp",
+    "nameSlug": "birasadivineapp",
+    "classFile": "BirasaDivineAppApp.ts",
+    "description": "Slash command app for BirasaDivine",
+    "implements": [
+        "IPostMessageSent"
+    ]
+}
